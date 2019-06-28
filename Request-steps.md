@@ -9,10 +9,10 @@ Feature: Your feature name
 ```
 | Parameter            | Description         | Example                     |
 | :----------------- | :------------- | :-------------------------------- |
-|`REQUEST FILE PATH`|Contents of the file that will be sent in the request for your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber#request-file-path)|
+|`REQUEST FILE PATH`|Contents of the file that will be sent in the request for your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/Request-steps#request-file-path)|
 |`HTTP METHOD`|Http method to be called against your API|GET\|POST\|PUT\|DELETE|
 |`URI`|Your API endpoint|/api/v1/pokemon/1/pikachu|
-|`PATH TO REQUEST DEFINITION FILE`|Json file defining url, method, body, headers and query params|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber#path-to-request-definition-file)|
+|`PATH TO REQUEST DEFINITION FILE`|Json file defining url, method, body, headers and query params|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/Request-steps#path-to-request-definition-file)|
 
 ##### Examples
 
