@@ -11,7 +11,7 @@ Feature: Your feature name
 ```
 | Parameter            | Description         | Example                     |
 | :----------------- | :------------- | :-------------------------------- |
-|`YOUR FEATURE TOGGLE NAME`|Key of your feature name defined in your application.yml|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber#your-feature-toggle-name)|
+|`YOUR FEATURE TOGGLE NAME`|Key of your feature name defined in your application.yml|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/Feature-toggles-steps#your-feature-toggle-name)|
 |`FEATURE STATUS`|Status you expect your feature when your API will be called|ENABLE\|DISABLE|
 
 ##### Examples
