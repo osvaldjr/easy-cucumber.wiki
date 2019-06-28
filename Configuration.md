@@ -1,0 +1,72 @@
+#### Maven dependency
+```xml
+<dependencies>
+    <dependency>
+        <groupId>io.github.osvaldjr</groupId>
+        <artifactId>easy-cucumber</artifactId>
+        <version>0.0.2</version>
+    </dependency>
+</dependencies>    
+<dependencyManagement>
+   <dependencies>
+       <dependency>
+           <groupId>io.github.osvaldjr</groupId>
+           <artifactId>easy-cucumber</artifactId>
+           <version>0.0.2</version>
+           <type>pom</type>
+           <scope>import</scope>
+       </dependency>
+   </dependencies>
+</dependencyManagement>
+```
+#### Junit runner
+Create an empty class that uses the Cucumber JUnit runner, configure step definitions and features path.
+```java
+@RunWith(Cucumber.class)
+@CucumberOptions(
+    plugin = {"pretty", "json:target/jsonReports/cucumber.json"},
+    features = {"src/test/resources/features"},//Here is your features folder
+    glue = {
+      "io.github.osvaldjr.stepdefinitions"
+    },
+    strict = true)
+public class RunCucumberTest extends EasyCucumberRunner
+
+```
+#### Basic Application test yml
+In your application test configuration, inform the application you endpoint will be testing
+```yaml
+target.url: http://localhost:8080
+```
+
+For additional configuration
+#### Full Application test yml options
+```yaml
+target.url: http://localhost:9000 # Your application endpoint
+
+dependencies:
+  stubby.url: http://localhost:9003 # Your stubby4node admin endpoint
+  ff4j:
+    redis:
+      server: localhost # FF4j redis host
+      port: 6379 # FF4j redis port
+
+logging:
+  level:
+    io.github.osvaldjr.gateways.feign.IntegrationClient: DEBUG
+
+feign:
+  client:
+    config:
+      default:
+        loggerLevel: FULL
+
+features:
+  RETRY_ON_FAILURE: retry-on-failure
+```
+
+#### Feature file
+```gherkin
+Given I make a GET to /
+Then I expect to receive a 200 status
+```
