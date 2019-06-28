@@ -33,14 +33,14 @@ Create an empty class that uses the Cucumber JUnit runner, configure step defini
 public class RunCucumberTest extends EasyCucumberRunner
 
 ```
-#### Basic Application test yml
+#### Basic application test yml
 In your application test configuration, inform the application you endpoint will be testing
 ```yaml
 target.url: http://localhost:8080
 ```
 
 For additional configuration
-#### Full Application test yml options
+#### Full application test yml options
 ```yaml
 target.url: http://localhost:9000 # Your application endpoint
 
