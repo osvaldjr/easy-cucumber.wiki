@@ -10,7 +10,7 @@ Feature: Your feature name
 | Parameter            | Description         | Example                     |
 | :----------------- | :------------- | :-------------------------------- |
 |`HTTP STATUS`|Http status expected to be returned by your API|200|
-|`RESPONSE BODY FILE PATH`|Contents of the response body expected to be returned by your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber#response-body-file-path)|
+|`RESPONSE BODY FILE PATH`|Contents of the response body expected to be returned by your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/Response-assertions-steps#response-body-file-path)|
 
 ##### Examples
 
