@@ -1,5 +1,5 @@
-* [Configuration](https://github.com/osvaldjr/easy-cucumber/wiki/Configuration
-)
+* [Configuration](https://github.com/osvaldjr/easy-cucumber/wiki/Configuration)
+* [Hooks](https://github.com/osvaldjr/easy-cucumber/wiki/Hooks)
 * [Mocks steps](https://github.com/osvaldjr/easy-cucumber/wiki/Mocks-steps)
 * [Feature toggles steps](https://github.com/osvaldjr/easy-cucumber/wiki/Feature-toggles-steps)
 * [Request steps](https://github.com/osvaldjr/easy-cucumber/wiki/Request-steps)
