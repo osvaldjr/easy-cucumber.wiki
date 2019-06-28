@@ -9,7 +9,7 @@ Feature: Your feature name
 
 | Parameter            | Description         | Example                     |
 | :----------------- | :------------- | :-------------------------------- |
-|`PATH OF MOCK FILES FOR REQUEST AND RESPONSE`|Json files defining expected request and response to your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/_new#path-of-mock-files-for-request-and-response)|
+|`PATH OF MOCK FILES FOR REQUEST AND RESPONSE`|Json files defining expected request and response to your API|[EXAMPLE](https://github.com/osvaldjr/easy-cucumber/wiki/Mocks-steps#path-of-mock-files-for-request-and-response)|
 |`DEPENDENCY NAME`|Alias for your http dependency|pokemon-service|
 |`TIMES TO YOUR MOCK SHOULD BE CALLED`|Times you expect your http dependency should be called|1|
 
