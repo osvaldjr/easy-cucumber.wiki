@@ -32,5 +32,5 @@ Feature: Your feature name
 |`POLICY NAME`|Name of the policy to be imported. This policy should be in the folder _src/test/resources/policy/defaut.policy_. Example: **"defaut.policy"**.<br>Generate policy steps:<br>1. Open ZAP;<br>2. Select **Analyse** menu option and select **Scan Policy Manager**;<br>3. Create your policy, select and export file;|
 
 # No issues
-- **Step "remove alerts" not update data report**
+- **Step "remove alerts" not update data report**<br>
 Because ZAP runs in daemon mode, removing existing alerts does not update the report.
