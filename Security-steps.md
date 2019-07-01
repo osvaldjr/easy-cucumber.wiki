@@ -29,4 +29,8 @@ Feature: Your feature name
 | Parameter            | Description         | 
 | :----------------- | :------------- | 
 |`PATH OPEN API`|URI Open API, consider in path the target url _${target.url}/v2/api-docs_. Example: **"/v2/api-docs"** |200|
-|`POLICY NAME`|Name of the policy to be imported. This policy should be in the folder _src/test/resources/policy/defaut.policy_. Example: **"defaut.policy"**|
+|`POLICY NAME`|Name of the policy to be imported. This policy should be in the folder _src/test/resources/policy/defaut.policy_. Example: **"defaut.policy"**.<br>Generate policy steps:<br>1. Open ZAP;<br>2. Select **Analyse** menu option and select **Scan Policy Manager**;<br>3. Create your policy, select and export file;|
+
+# No issues
+- **Step "remove alerts" not update data report**
+Because ZAP runs in daemon mode, removing existing alerts does not update the report.
