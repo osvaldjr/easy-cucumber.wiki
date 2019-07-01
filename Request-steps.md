@@ -7,7 +7,7 @@ Feature: Your feature name
     Given I have a request with body <REQUEST FILE PATH>
     When I make a <HTTP METHOD> to <URI>
     When I make a request defined in <PATH TO REQUEST DEFINITION FILE>
-    And my application host is <YOUR APPLICATION HOST>
+    Given my application host is <YOUR APPLICATION HOST>
 ```
 
 | Parameter                         | Description                                                                    | Example                                                                                                 |
