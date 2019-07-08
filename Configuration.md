@@ -63,6 +63,12 @@ feign:
 
 features:
   RETRY_ON_FAILURE: retry-on-failure
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/YOUR_DB_NAME
+    username: <USERNAME>
+    password: <PASSWORD>
 ```
 
 #### Feature file
