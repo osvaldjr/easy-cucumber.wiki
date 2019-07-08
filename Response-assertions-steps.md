@@ -28,4 +28,4 @@ Feature: Your feature name
   Then I expect http_response_body_expected as response
   ```
 
-  Using this step, you should put a file `http_response_body_expected.json` in your `resources/data/pokemon/` folder. Easy cucumber will load file contents and match against the data your API returned
+  Using this step, you should put a file `http_response_body_expected.json` in your `resources/data/YOUR_FEATURE_FILE_NAME/` folder. Easy cucumber will load file contents and match against the data your API returned
