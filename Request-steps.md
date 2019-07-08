@@ -27,7 +27,7 @@ Feature: Your feature name
   ```gherkin
   Given I have a request with body http_request_body
   ```
-  Using this step, you should put a file `http_request_body.json` in your `resources/data/pokemon/` folder, witch will contain data you want to be sent to your application
+  Using this step, you should put a file `http_request_body.json` in your `resources/data/YOUR_FEATURE_FILE_NAME/` folder, witch will contain data you want to be sent to your application
   After that, you can use step above to make request to your application
 
   ```gherkin
@@ -41,7 +41,7 @@ Feature: Your feature name
     When I make a request defined in http_request_post
   ```
 
-    Using this step, you should put a file `http_request_post.json` in your `resources/data/pokemon/` folder, witch will contain all information necessary to make request to your application. Easy Cucumber will load file contents and execute request.
+    Using this step, you should put a file `http_request_post.json` in your `resources/data/YOUR_FEATURE_FILE_NAME/` folder, witch will contain all information necessary to make request to your application. Easy Cucumber will load file contents and execute request.
 
     ```json
         {
