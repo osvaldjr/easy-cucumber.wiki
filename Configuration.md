@@ -42,15 +42,6 @@ target.url: http://localhost:8080
 For additional configuration
 #### Full application test yml options
 ```yaml
-target.url: http://localhost:9000 # Your application endpoint
-
-dependencies:
-  stubby.url: http://localhost:9003 # Your stubby4node admin endpoint
-  ff4j:
-    redis:
-      server: localhost # FF4j redis host
-      port: 6379 # FF4j redis port
-
 logging:
   level:
     io.github.osvaldjr.gateways.feign.IntegrationClient: DEBUG
@@ -60,20 +51,33 @@ feign:
     config:
       default:
         loggerLevel: FULL
+        
+target.url: http://localhost:9000 # Your application endpoint
 
-features:
-  ALIAS_TOGGLE: key-toggle
+dependencies:
+  stubby.url: http://localhost:9003 # Your stubby4node admin endpoint
+  owasp:
+    overwriteDataFolder: /tmp/ # If use owasp in docker, save session files in folder
+  ff4j: # Configure FF4j
+    redis:
+      server: localhost
+      port: 6379
 
 spring:
-  datasource:
+  datasource: # Configure relational database
     url: jdbc:postgresql://localhost:5432/YOUR_DB_NAME
     username: <USERNAME>
     password: <PASSWORD>
-  activemq:
+  activemq: # Configure ActiveMQ queue
     broker-url: tcp://localhost:61616
     user: <USERNAME>
     password: <PASSWORD>
 
+features:
+  names:
+  - <KEY_TOGGLE_1>
+  - <KEY_TOGGLE_2>
+  
 queues:
   names:
   - <NAME_QUEUE_1>
