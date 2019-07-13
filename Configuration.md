@@ -62,13 +62,22 @@ feign:
         loggerLevel: FULL
 
 features:
-  RETRY_ON_FAILURE: retry-on-failure
+  ALIAS_TOGGLE: key-toggle
 
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/YOUR_DB_NAME
     username: <USERNAME>
     password: <PASSWORD>
+  activemq:
+    broker-url: tcp://localhost:61616
+    user: <USERNAME>
+    password: <PASSWORD>
+
+queues:
+  names:
+  - <NAME_QUEUE_1>
+  - <NAME_QUEUE_2>
 ```
 
 #### Feature file
