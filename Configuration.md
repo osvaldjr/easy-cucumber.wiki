@@ -25,7 +25,7 @@ Create an empty class that uses the Cucumber JUnit runner, configure step defini
 @RunWith(Cucumber.class)
 @CucumberOptions(
     plugin = {"pretty", "json:target/jsonReports/cucumber.json"},
-    features = {"src/test/resources/features"}, //Here is your features folder
+    features = {"src/test/resources/features"}, // Here is your features folder
     glue = {
       "io.github.osvaldjr.stepdefinitions"
     },
@@ -73,12 +73,12 @@ spring:
     user: <USERNAME>
     password: <PASSWORD>
 
-features:
+features: # Configure feature toggles
   names:
   - <KEY_TOGGLE_1>
   - <KEY_TOGGLE_2>
   
-queues:
+queues: # Configure queues
   names:
   - <NAME_QUEUE_1>
   - <NAME_QUEUE_2>
