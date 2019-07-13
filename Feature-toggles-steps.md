@@ -25,5 +25,6 @@ Feature: Your feature name
 
     ```yaml
     features:
-      RETRY_ON_FAILURE: retry-on-failure
+      names: 
+      - retry-on-failure
     ```
