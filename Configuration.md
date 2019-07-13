@@ -25,7 +25,7 @@ Create an empty class that uses the Cucumber JUnit runner, configure step defini
 @RunWith(Cucumber.class)
 @CucumberOptions(
     plugin = {"pretty", "json:target/jsonReports/cucumber.json"},
-    features = {"src/test/resources/features"},//Here is your features folder
+    features = {"src/test/resources/features"}, //Here is your features folder
     glue = {
       "io.github.osvaldjr.stepdefinitions"
     },
