@@ -25,7 +25,7 @@ Feature: Your feature name
   If you want to define the content in request body to your application, you should use this step to tell where the body content file is located
 
   ```gherkin
-  Given I have a request with body http_request_body
+  Given I have a request with body http_request_body.json
   ```
   Using this step, you should put a file `http_request_body.json` in your `resources/data/YOUR_FEATURE_FILE_NAME/` folder, witch will contain data you want to be sent to your application
   After that, you can use step above to make request to your application
@@ -38,7 +38,7 @@ Feature: Your feature name
   If you want to define your entire request at one time and execute it, you can use this step
 
   ```gherkin
-    When I make a request defined in http_request_post
+    When I make a request defined in http_request_post.json
   ```
 
     Using this step, you should put a file `http_request_post.json` in your `resources/data/YOUR_FEATURE_FILE_NAME/` folder, witch will contain all information necessary to make request to your application. Easy Cucumber will load file contents and execute request.
