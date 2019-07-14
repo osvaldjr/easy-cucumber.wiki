@@ -4,7 +4,7 @@
     <dependency>
         <groupId>io.github.osvaldjr</groupId>
         <artifactId>easy-cucumber</artifactId>
-        <version>0.0.4</version>
+        <version>{ALTER FOR THE LATEST VERSION}</version>
     </dependency>
 </dependencies>    
 <dependencyManagement>
@@ -12,7 +12,7 @@
        <dependency>
            <groupId>io.github.osvaldjr</groupId>
            <artifactId>easy-cucumber</artifactId>
-           <version>0.0.4</version>
+           <version>{ALTER FOR THE LATEST VERSION}</version>
            <type>pom</type>
            <scope>import</scope>
        </dependency>
