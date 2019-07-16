@@ -8,7 +8,7 @@ Feature: Your feature name
     Then I expect to receive a <HTTP STATUS> with body <RESPONSE BODY FILE PATH>
     Then I expect <RESPONSE BODY FILE PATH> as response
     Then response contains property <JSON PATH> with value <VALUE>
-    Then response does not contain property [1]updatedDate
+    Then response does not contain property <JSON PATH>
 ```
 
 | Parameter                 | Description                                                       | Example                                                                                                     |
