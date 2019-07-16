@@ -27,7 +27,7 @@ Feature: Your feature name
         
         If in your test application.yml you had your stubby admin endpoint configured:
         ```yaml
-        dependencies.integration.url: http://localhost:8889
+        dependencies.stubby.url: http://localhost:8889
         ```
         Then you should put the stubby portal url as your pokemon dependency in your application.yml
         ```properties
