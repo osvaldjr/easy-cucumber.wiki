@@ -5,7 +5,7 @@ Feature: Your feature name
 
   Scenario: Your scenario description
     Then I expect to receive a <HTTP STATUS> status
-    Then I expect to receive a <HTTP STATUS> with body <RESPONSE BODY FILE PATH>
+    Then I expect to receive a <HTTP STATUS> status with body <RESPONSE BODY FILE PATH>
     Then I expect <RESPONSE BODY FILE PATH> as response
     Then response contains property <JSON PATH> with value <VALUE>
     Then response does not contain property <JSON PATH>
