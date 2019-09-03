@@ -34,3 +34,11 @@ Feature: Your feature name
   ```gherkin database_assertions.feature
   Given I want to execute sql script delete.sql
   ```
+
+##### Steps
+
+- ###### THE TABLE <YOUR TABLE NAME> SHOULD HAVE THE FOLLOWING DATA
+
+  To validate as columns you can use regex, example: [0-9], null, [A-Za-z]{3}
+  
+  ![](https://i.pinimg.com/originals/27/d0/24/27d0245c348d1148a2e85a0bf2ad2c64.png)
