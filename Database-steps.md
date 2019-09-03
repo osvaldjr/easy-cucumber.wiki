@@ -4,14 +4,16 @@
 Feature: Your feature name
 
   Scenario: Your scenario description
-    And I want to execute sql script <YOUR SQL SCRIPT>
-    And the table <YOUR TABLE NAME> has the following data:
+    Given I want to execute sql script <YOUR SQL SCRIPT>
+    Given I want to execute sql file in path <YOUR SQL SCRIPT>
+    Given the table <YOUR TABLE NAME> has the following data:
       | <COLUMN NAME 1>  | <COLUMN NAME 2> | <COLUMN NAME N> |
       | <COLUMN VALUE 1> | <COLUMN VALUE 2>| <COLUMN VALUE N>|
       | <COLUMN VALUE 1> | <COLUMN VALUE 2>| <COLUMN VALUE N>|
     Then the table <YOUR TABLE NAME> should have the following data:
       | <COLUMN NAME 1>  | <COLUMN NAME 2> | <COLUMN NAME N> |
       | <COLUMN VALUE 1> | <COLUMN VALUE 2>| <COLUMN VALUE N>|
+    Then the table <YOUR TABLE NAME> is empty
 ```
 
 | Parameter         | Description                                                | Example                                                                                  |
