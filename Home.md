@@ -1,8 +1,16 @@
-O Easy Cucumber é uma biblioteca baseada em Cucumber JVM que oferece steps pré definidos para utilizar em seu teste, evitando que escreva código de implementação dos Gherkins.
+O Easy Cucumber é uma biblioteca baseada em Cucumber JVM que oferece steps pré definidos para utilizar em seu teste de backend, evitando que escreva código de implementação dos Gherkins.
 
-Para saber quais Gherkins estão disponíveis basta acessar o próprio código da biblioteca ou seguir o Wiki do GitHub.
+Ele é sub divido nos seguintes módulos:
 
-Exemplos de funcionalidades que são possíveis com os Gherkins:
+- Core
+- Datasource
+- JMS
+- Mock
+- Owasp Zap
+
+Dado a funcionalidade que você precisa testar é necessário adicionar o módulo específico, por exemplo, para steps de fila é necessário adicionar o módulo JMS; steps de banco de dados utilizam o módulo DATASOURCE e assim por diante.
+
+Exemplos de funcionalidades que são possíveis:
 
 - Faça requests GET, POST, PUT and DELETE para suas APIs;
 - Crie mock das suas integrações utilizando Stubby4Node ou Mockserver;
@@ -11,6 +19,6 @@ Exemplos de funcionalidades que são possíveis com os Gherkins:
 - Insira massa de dados em banco de dados e faça assert das tabelas;
 - Put e Get de mensagem em fila utilizando JMS;
 
-O Easy Cucumber é sub divido em módulos, dado a funcionalidade que você precisa é necessário adicionar o módulo específico, por exemplo, steps de fila é necessário adicionar o módulo JMS, steps de banco de dados utiliza o módulo DATASOURCE e assim por diante.
+No Wiki de cada módulo é possível conhecer os Gherkins disponíveis.
 
 Wiki da versão 1 que está deprecated: https://github.com/osvaldjr/easy-cucumber/tree/master/docs/deprecated
