@@ -3,7 +3,9 @@ Enquanto isso você pode verificar a documentação antiga: https://github.com/o
 
 # Configuração
 
-Alterações do pom.xml
+Para configurar o projeto pode considerar os exemplos: https://github.com/osvaldjr/easy-cucumber/tree/master/examples
+
+Alterações do pom.xml:
 
 ```xml
 <dependencies>
@@ -15,7 +17,7 @@ Alterações do pom.xml
 </dependencies>    
 ```
 
-Alterações do application.yml
+Alterações do application.yml:
 
 ```yaml
 # spring properties
