@@ -35,4 +35,4 @@ _Solução_:
 
 ![](https://camo.githubusercontent.com/9633dba433c6ece34bb33429e1afdeca3d48e307/687474703a2f2f692e696d6775722e636f6d2f31566b775359752e706e67)
 
-4. Adicione **Glue** como `io.github.osvaldjr.stepdefinitions`
+4. Adicione **Glue** como `io.github.osvaldjr`
