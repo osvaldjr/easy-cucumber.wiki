@@ -1,5 +1,6 @@
 #### Configurando IntelliJ runner
 _Erro_:
+
 Pode ocorrer quando o feature está sendo executado pela IDE mas não está achando os steps do Easy Cucumber.
 
 ```java
