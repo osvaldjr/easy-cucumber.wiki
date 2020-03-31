@@ -3,7 +3,7 @@ Enquanto isso você pode verificar a documentação antiga: https://github.com/o
 
 # Configuração
 
-Para configurar o projeto pode considerar os exemplos: https://github.com/osvaldjr/easy-cucumber/tree/master/examples
+Exemplo de configuração de projeto: https://github.com/osvaldjr/easy-cucumber/tree/master/examples/simple-springboot-core
 
 Alterações do pom.xml:
 
