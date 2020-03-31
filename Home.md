@@ -1,4 +1,4 @@
-O Easy Cucumber é uma biblioteca baseada em Cucumber JVM que oferece steps pré definidos para você utilizar em seu teste, evitando que você escreva código de implementação dos Gherkins.
+O Easy Cucumber é uma biblioteca baseada em Cucumber JVM que oferece steps pré definidos para utilizar em seu teste, evitando que escreva código de implementação dos Gherkins.
 
 Para saber quais Gherkins estão disponíveis basta acessar o próprio código da biblioteca ou seguir o Wiki do Github.
 
