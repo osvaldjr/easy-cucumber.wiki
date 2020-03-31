@@ -1,8 +1,8 @@
 # Configuração
 
-Exemplo de configuração de projeto: https://github.com/osvaldjr/easy-cucumber/tree/master/examples/simple-springboot-core
+Exemplo de configuração de projeto: [simple-springboot-core](https://github.com/osvaldjr/easy-cucumber/tree/master/examples/simple-springboot-core)
 
-Alterações do pom.xml:
+Adicionar dependência no pom.xml:
 
 ```xml
 <dependencies>
@@ -14,7 +14,7 @@ Alterações do pom.xml:
 </dependencies>    
 ```
 
-Alterações do application.yml:
+Adicionar configurações no application.yml do teste:
 
 ```yaml
 # spring properties
