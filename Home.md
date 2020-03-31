@@ -4,7 +4,7 @@ Ele é sub divido nos seguintes módulos:
 
 - Core
 - Datasource
-- JMS
+- Jms
 - Mock
 - Owasp Zap
 
