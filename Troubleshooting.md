@@ -1,5 +1,5 @@
 #### Configurando IntelliJ runner
-_Error_:
+_Erro_:
 
 ```java
 objc[20650]: Class JavaLaunchHelper is implemented in both /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/bin/java (0x10663b4c0) and /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/jre/lib/libinstrument.dylib (0x1066bb4e0). One of the two will be used. Which one is undefined.
@@ -24,7 +24,7 @@ Caused by: java.lang.ClassNotFoundException: org.springframework.transaction.Tra
 	... 12 more
 ```
 
-_Solution_:
+_Solução_:
 
 1. Abra o IntelliJ.
 2. Depois de abrir IntelliJ, selecione **Run/Debug Configuration** e selecione **Edit Configurations...**
