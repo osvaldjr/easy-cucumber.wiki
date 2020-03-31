@@ -1,5 +1,6 @@
 #### Configurando IntelliJ runner
 _Erro_:
+Pode ocorrer quando o feature está sendo executado pela IDE mas não está achando os steps do Easy Cucumber.
 
 ```java
 objc[20650]: Class JavaLaunchHelper is implemented in both /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/bin/java (0x10663b4c0) and /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/jre/lib/libinstrument.dylib (0x1066bb4e0). One of the two will be used. Which one is undefined.
