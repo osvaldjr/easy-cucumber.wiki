@@ -12,3 +12,5 @@ Exemplos de funcionalidades que são possíveis com os Gherkins:
 - Put e Get de mensagem em fila utilizando JMS;
 
 O Easy Cucumber é sub divido em módulos, dado a funcionalidade que você precisa é necessário adicionar o módulo específico, por exemplo, steps de fila é necessário adicionar o módulo JMS, steps de banco de dados utiliza o módulo DATASOURCE e assim por diante.
+
+Wiki da versão 1 que está deprecated: https://github.com/osvaldjr/easy-cucumber/tree/master/docs/deprecated
