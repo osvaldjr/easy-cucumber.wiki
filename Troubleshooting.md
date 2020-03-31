@@ -31,7 +31,7 @@ _Solução_:
 
 ![](https://camo.githubusercontent.com/41be4a13000f0aecfe8cb993c2d717ad03710386/687474703a2f2f692e696d6775722e636f6d2f3953314672367a2e706e67)
 
-3. Selecione **Defaults** pela janela **Run/Debug Configuration** e marque **Cucumber Java**.
+3. Em **Defaults** da janela **Run/Debug Configuration** selecione **Cucumber Java**.
 
 ![](https://camo.githubusercontent.com/9633dba433c6ece34bb33429e1afdeca3d48e307/687474703a2f2f692e696d6775722e636f6d2f31566b775359752e706e67)
 
