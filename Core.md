@@ -10,6 +10,7 @@ Adicionar dependência no **pom.xml**:
         <groupId>io.github.osvaldjr</groupId>
         <artifactId>easy-cucumber-core</artifactId>
         <version>{Utilizar a versão mais recente}</version>
+        <scope>test</scope>
     </dependency>
 </dependencies>    
 ```
