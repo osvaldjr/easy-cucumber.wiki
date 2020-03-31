@@ -1,6 +1,3 @@
-Está sendo escrito, aguarde ...
-Enquanto isso você pode verificar a documentação antiga: https://github.com/osvaldjr/easy-cucumber/tree/master/docs/deprecated
-
 # Configuração
 
 Exemplo de configuração de projeto: https://github.com/osvaldjr/easy-cucumber/tree/master/examples/simple-springboot-core
