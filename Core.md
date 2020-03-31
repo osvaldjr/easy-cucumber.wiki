@@ -4,37 +4,44 @@ Enquanto isso você pode verificar a documentação antiga: https://github.com/o
 # Configuração
 
 # Gherkins
-`I have a request with body ([^\"]*)`
 
----
-`I make a ([^\"]*) to ([^\"]*)`
-
----
-`I expect ([^\"]*) as response`
-
----
-`I make a request defined in ([^\"]*)`
-
----
-`I expect to receive a (\\d+) status`
-
----
-`I expect to receive a (\\d+) status with body ([^\"]*)`
-
----
-`my application host is ([^\"]*)`
-
----
-`response contains property ([^\"]*) with value ([^\"]*)`
-
-description...
----
-`response does not contain property ([^\"]*)`
+#### `I have a request with body ([^\"]*)`
 
 description...
 
----
-`response is valid according to schema ([^\"]*)`
+#### `I make a ([^\"]*) to ([^\"]*)`
+
+description...
+
+#### `I expect ([^\"]*) as response`
+
+description...
+
+#### `I make a request defined in ([^\"]*)`
+
+description...
+
+#### `I expect to receive a (\\d+) status`
+
+description...
+
+#### `I expect to receive a (\\d+) status with body ([^\"]*)`
+
+description...
+
+#### `my application host is ([^\"]*)`
+
+description...
+
+#### `response contains property ([^\"]*) with value ([^\"]*)`
+
+description...
+
+#### `response does not contain property ([^\"]*)`
+
+description...
+
+#### `response is valid according to schema ([^\"]*)`
 
 description...
 
