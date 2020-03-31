@@ -1,4 +1,4 @@
-#### Configure IntelliJ runner
+#### Configurando IntelliJ runner
 _Error_:
 
 ```java
@@ -26,13 +26,13 @@ Caused by: java.lang.ClassNotFoundException: org.springframework.transaction.Tra
 
 _Solution_:
 
-1. Launch IntelliJ.
-2. After opening IntelliJ, select **Run/Debug Configuration** and select **Edit Configurations...**
+1. Abra o IntelliJ.
+2. Depois de abrir IntelliJ, selecione **Run/Debug Configuration** e selecione **Edit Configurations...**
 
 ![](https://camo.githubusercontent.com/41be4a13000f0aecfe8cb993c2d717ad03710386/687474703a2f2f692e696d6775722e636f6d2f3953314672367a2e706e67)
 
-3. Now select **Defaults** from the **Run/Debug Configuration** window and choose **Cucumber Java**.
+3. Selecione **Defaults** pela janela **Run/Debug Configuration** e marque **Cucumber Java**.
 
 ![](https://camo.githubusercontent.com/9633dba433c6ece34bb33429e1afdeca3d48e307/687474703a2f2f692e696d6775722e636f6d2f31566b775359752e706e67)
 
-4. Add **Glue** to `io.github.osvaldjr.stepdefinitions`
+4. Adicione **Glue** como `io.github.osvaldjr.stepdefinitions`
