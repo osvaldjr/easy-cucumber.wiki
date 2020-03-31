@@ -3,6 +3,31 @@ Enquanto isso você pode verificar a documentação antiga: https://github.com/o
 
 # Configuração
 
+Alterações do pom.xml
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>io.github.osvaldjr</groupId>
+        <artifactId>easy-cucumber-core</artifactId>
+        <version>{ALTER FOR THE LATEST VERSION}</version>
+    </dependency>
+</dependencies>    
+```
+
+Alterações do application.yml
+
+```yaml
+# spring properties
+
+server.port: 9000
+
+# easy cucumber properties
+
+easycucumber:
+   target.url: http://localhost:9000
+```
+
 # Gherkins
 
 #### `I have a request with body ([^\"]*)`
