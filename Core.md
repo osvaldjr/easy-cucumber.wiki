@@ -30,7 +30,7 @@ easycucumber:
 
 `server.port` Porta que a aplicação vai iniciar com @SpringBootTest.
 
-`easycucumber.target.url` URL da aplicação que será testada, essa URL será utilizada para o Easy Cucumber fazer request e validar responses.
+`easycucumber.target.url` URL da aplicação que será testada.
 
 # Gherkins
 
