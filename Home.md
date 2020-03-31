@@ -2,11 +2,11 @@ O Easy Cucumber é uma biblioteca baseada em Cucumber JVM que oferece steps pré
 
 Ele é sub divido nos seguintes módulos:
 
-- Core
-- Datasource
-- Jms
-- Mock
-- Owasp Zap
+- [Core](https://github.com/osvaldjr/easy-cucumber/wiki/Core)
+- [Datasource](https://github.com/osvaldjr/easy-cucumber/wiki/Datasource)
+- [Jms](https://github.com/osvaldjr/easy-cucumber/wiki/Jms)
+- [Mock](https://github.com/osvaldjr/easy-cucumber/wiki/Mock)
+- [Owasp Zap](https://github.com/osvaldjr/easy-cucumber/wiki/Owasp-Zap)
 
 Dado a funcionalidade que você precisa testar é necessário adicionar o módulo específico, por exemplo, para steps de fila é necessário adicionar o módulo JMS; steps de banco de dados utilizam o módulo DATASOURCE e assim por diante.
 
