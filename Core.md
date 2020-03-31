@@ -20,11 +20,13 @@ Alterações do application.yml
 ```yaml
 # spring properties
 
+# Porta que a aplicação vai iniciar com SpringBootTest
 server.port: 9000
 
 # easy cucumber properties
 
 easycucumber:
+   # URL da aplicação que será iniciada, essa URL é a que o Easy Cucumber vai utilizar para os requests
    target.url: http://localhost:9000
 ```
 
