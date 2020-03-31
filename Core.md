@@ -10,7 +10,7 @@ Alterações do pom.xml
     <dependency>
         <groupId>io.github.osvaldjr</groupId>
         <artifactId>easy-cucumber-core</artifactId>
-        <version>{ALTER FOR THE LATEST VERSION}</version>
+        <version>{Utilizar a versão mais recente}</version>
     </dependency>
 </dependencies>    
 ```
@@ -20,15 +20,17 @@ Alterações do application.yml
 ```yaml
 # spring properties
 
-# Porta que a aplicação vai iniciar com SpringBootTest
 server.port: 9000
 
 # easy cucumber properties
 
 easycucumber:
-   # URL da aplicação que será iniciada, essa URL é a que o Easy Cucumber vai utilizar para os requests
    target.url: http://localhost:9000
 ```
+
+`server.port` Porta que a aplicação vai iniciar com @SpringBootTest.
+
+`easycucumber.target.url` URL da aplicação que será testada, essa URL será utilizada para o Easy Cucumber fazer request e validar responses.
 
 # Gherkins
 
